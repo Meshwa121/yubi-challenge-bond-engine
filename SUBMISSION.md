@@ -16,7 +16,7 @@ Price fixed-coupon bonds deterministically and at high throughput from market da
 **Trade-offs:** exact `Fraction` year-fractions (cost: slow cold build) give bit-exact float/Decimal parity; bucketed padded matrices beat per-bond loops and avoid ragged-array overhead; floating-point Newton with bisection fallback trades a little code for guaranteed convergence.
 
 ## 3. User Interface
-CLI (`python -m bondengine.cli`) printing a table plus JSON with cash flows; Python library API.
+CLI (`python -m bondengine.cli`) printing a table plus JSON with cash flows; Python library API.  
 CLI (`python -m bondengine.cli`) with table and JSON output; Python library API; optional Streamlit dashboard (`dashboard/app.py`) for pricing, cash flows, price–yield and scenario analysis, and batch JSON pricing.
 
 ## 4. System Architecture & Technical Approach
