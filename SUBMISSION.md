@@ -1,5 +1,5 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** Meshwa Verma
+**Candidate Name:** Meshwa Verma/
 **Institution & Roll Identifier:** VIT Bhopal University
 **GitHub Repository Link:** https://github.com/Meshwa121/yubi-challenge-bond-engine
 **Target Commit Hash:** 4f508b3cdff2b8d89e44304d0cd2d8c59ff08655
