@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** Meshwa Verma/
-**Institution & Roll Identifier:** VIT Bhopal University
-**GitHub Repository Link:** https://github.com/Meshwa121/yubi-challenge-bond-engine
-**Target Commit Hash:** 4f508b3cdff2b8d89e44304d0cd2d8c59ff08655
+**Candidate Name:** Meshwa Verma  
+**Institution & Roll Identifier:** VIT Bhopal University  
+**GitHub Repository Link:** https://github.com/Meshwa121/yubi-challenge-bond-engine  
+**Target Commit Hash:** 4f508b3cdff2b8d89e44304d0cd2d8c59ff08655  
 
 ## 1. Problem Definition
 Price fixed-coupon bonds deterministically and at high throughput from market data (yield or clean price, optional zero curve) and term-sheet conventions: day-count, frequency, stubs, EOM, business-day adjustment. Outputs: cash flows, accrued, clean/dirty price, yield, risk measures, price sensitivity.
