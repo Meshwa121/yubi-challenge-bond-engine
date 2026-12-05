@@ -41,7 +41,6 @@ Coupon per period = `face × rate × yf(period)` so stubs and ACT/360-type bonds
 Settlement must satisfy `issue ≤ settle < maturity`. Pinned dependencies: `requirements.txt`; base image pinned in `Dockerfile`.
 
 ## Dashboard 
+```
 pip install -r requirements-dashboard.txt  
 PYTHONPATH=src streamlit run dashboard/app.py         # Windows cmd: set PYTHONPATH=src first, then: python -m streamlit run dashboard/app.py
-
-```
