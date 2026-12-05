@@ -1,0 +1,40 @@
+{
+  "env": {
+    "python": "3.14.5",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cores": 4,
+    "seed": 42,
+    "settle": "2026-12-07",
+    "bonds_unique": 5000,
+    "bonds_total_vectorised": 1000000,
+    "note": "random term sheets: 3-25y, 6 day-counts, freq 1/2/4/12, coupon 0-12%, yield -0..14%"
+  },
+  "cashflow_build_cold": {
+    "bonds_per_sec": 1698.8089243354175,
+    "mean_us": 588.6477199848741
+  },
+  "scalar_latency_us": {
+    "price_from_yield": {
+      "p50": 5.2,
+      "p95": 29.105000000000018,
+      "p99": 48.10200000000005
+    },
+    "yield_from_price": {
+      "p50": 61.25,
+      "p95": 436.21500000000003,
+      "p99": 729.4320000000007
+    }
+  },
+  "scalar_risk_bonds_per_sec": 39999.935999615074,
+  "baseline_naive_loop_price_bonds_per_sec": 111600.66603277487,
+  "vectorised": {
+    "price_bonds_per_sec": 606264.4579382295,
+    "yield_solve_bonds_per_sec": 57811.99531012014,
+    "risk_bonds_per_sec": 309332.1775026064,
+    "max_abs_yield_error": 1.9919760285702637e-12,
+    "speedup_price_vs_naive_loop": 5.4324448006446655,
+    "full_reprice_1M_seconds_est": 1.6494451998732984
+  }
+}

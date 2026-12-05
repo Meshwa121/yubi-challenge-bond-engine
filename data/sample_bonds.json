@@ -1,0 +1,13 @@
+{
+  "settlement_date": "2026-12-07",
+  "bonds": [
+    {"isin": "IN-GSEC-2036", "issue_date": "2026-06-15", "maturity_date": "2036-06-15", "coupon_rate": 0.0675, "frequency": 2, "day_count": "30/360US", "yield": 0.0690},
+    {"isin": "CORP-ACT365", "issue_date": "2024-03-31", "maturity_date": "2029-03-31", "coupon_rate": 0.0925, "frequency": 4, "day_count": "ACT/365F", "bdc": "MODIFIED_FOLLOWING", "eom": true, "clean_price": 101.25},
+    {"isin": "EURO-30E", "issue_date": "2025-01-31", "maturity_date": "2032-01-31", "coupon_rate": 0.045, "frequency": 1, "day_count": "30E/360", "eom": true, "yield": 0.0475},
+    {"isin": "ICMA-STUB", "issue_date": "2026-09-10", "maturity_date": "2031-03-01", "coupon_rate": 0.0800, "frequency": 2, "day_count": "ACT/ACT ICMA", "clean_price": 99.10},
+    {"isin": "ISDA-LEAP", "issue_date": "2023-02-28", "maturity_date": "2028-02-29", "coupon_rate": 0.0550, "frequency": 2, "day_count": "ACT/ACT ISDA", "yield": 0.0610},
+    {"isin": "ZERO-5Y", "issue_date": "2026-12-07", "maturity_date": "2031-12-07", "coupon_rate": 0.0, "frequency": 2, "day_count": "30/360US", "yield": 0.0725},
+    {"isin": "MONTHLY-360", "issue_date": "2025-07-15", "maturity_date": "2028-07-15", "coupon_rate": 0.1050, "frequency": 12, "day_count": "ACT/360", "clean_price": 102.40},
+    {"isin": "NEG-YIELD", "issue_date": "2024-12-07", "maturity_date": "2030-12-07", "coupon_rate": 0.0050, "frequency": 1, "day_count": "ACT/ACT ISDA", "yield": -0.0020}
+  ]
+}

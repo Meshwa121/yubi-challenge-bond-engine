@@ -1,0 +1,40 @@
+{
+  "env": {
+    "python": "3.12.7",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "cpu": "n/a",
+    "cores": 4,
+    "seed": 42,
+    "settle": "2026-12-07",
+    "bonds_unique": 5000,
+    "bonds_total_vectorised": 1000000,
+    "note": "random term sheets: 3-25y, 6 day-counts, freq 1/2/4/12, coupon 0-12%, yield -0..14%"
+  },
+  "cashflow_build_cold": {
+    "bonds_per_sec": 420.5271928555941,
+    "mean_us": 2377.9675060000045
+  },
+  "scalar_latency_us": {
+    "price_from_yield": {
+      "p50": 8.523,
+      "p95": 47.5281,
+      "p99": 83.69723000000029
+    },
+    "yield_from_price": {
+      "p50": 107.9495,
+      "p95": 753.8920000000003,
+      "p99": 1516.8849300000002
+    }
+  },
+  "scalar_risk_bonds_per_sec": 10768.748614250519,
+  "baseline_naive_loop_price_bonds_per_sec": 66689.11955943993,
+  "vectorised": {
+    "price_bonds_per_sec": 1239933.2577652982,
+    "yield_solve_bonds_per_sec": 32164.46087478742,
+    "risk_bonds_per_sec": 250200.09039158496,
+    "max_abs_yield_error": 1.9919760285702637e-12,
+    "speedup_price_vs_naive_loop": 18.59273695554111,
+    "full_reprice_1M_seconds_est": 0.8064950220000355
+  }
+}
