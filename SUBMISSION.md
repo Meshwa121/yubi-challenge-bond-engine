@@ -17,6 +17,7 @@ Price fixed-coupon bonds deterministically and at high throughput from market da
 
 ## 3. User Interface
 CLI (`python -m bondengine.cli`) printing a table plus JSON with cash flows; Python library API.
+CLI (`python -m bondengine.cli`) with table and JSON output; Python library API; optional Streamlit dashboard (`dashboard/app.py`) for pricing, cash flows, price–yield and scenario analysis, and batch JSON pricing.
 
 ## 4. System Architecture & Technical Approach
 Street convention: `P_dirty = Σ CF_i (1+y/f)^-(i+w)`, `w = 1 − yf(start,settle)/yf(period)`; coupon_i = face·rate·yf(period_i); clean = dirty − accrued. Supported: 30/360 US, 30E/360, ACT/360, ACT/365F, ACT/ACT ISDA and ICMA (reference periods handle stubs). Schedules roll backward from maturity (no day drift), modified-following/following/preceding adjustment.
