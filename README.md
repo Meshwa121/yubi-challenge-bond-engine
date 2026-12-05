@@ -39,3 +39,8 @@ Layout: `src/bondengine/{daycount,calendar,schedule,bond,pricing,risk,curve,elas
 Street yield: `dirty = Σ CF_i / (1+y/f)^(i+w)`, `w = 1 − yf(period_start, settle)/yf(period)`; clean = dirty − accrued.
 Coupon per period = `face × rate × yf(period)` so stubs and ACT/360-type bonds are exact. Redemption bullet.
 Settlement must satisfy `issue ≤ settle < maturity`. Pinned dependencies: `requirements.txt`; base image pinned in `Dockerfile`.
+
+## Dashboard 
+```
+pip install -r requirements-dashboard.txt  
+PYTHONPATH=src streamlit run dashboard/app.py         # Windows cmd: set PYTHONPATH=src first, then: python -m streamlit run dashboard/app.py

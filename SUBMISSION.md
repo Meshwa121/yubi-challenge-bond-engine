@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** Meshwa Verma
-**Institution & Roll Identifier:** VIT Bhopal University
-**GitHub Repository Link:** https://github.com/Meshwa121/yubi-challenge-bond-engine
-**Target Commit Hash:** 4f508b3cdff2b8d89e44304d0cd2d8c59ff08655
+**Candidate Name:** Meshwa Verma  
+**Institution & Roll Identifier:** VIT Bhopal University | 23BCE11207  
+**GitHub Repository Link:** https://github.com/Meshwa121/yubi-challenge-bond-engine  
+**Target Commit Hash:** 4f508b3cdff2b8d89e44304d0cd2d8c59ff08655  
 
 ## 1. Problem Definition
 Price fixed-coupon bonds deterministically and at high throughput from market data (yield or clean price, optional zero curve) and term-sheet conventions: day-count, frequency, stubs, EOM, business-day adjustment. Outputs: cash flows, accrued, clean/dirty price, yield, risk measures, price sensitivity.
@@ -16,7 +16,8 @@ Price fixed-coupon bonds deterministically and at high throughput from market da
 **Trade-offs:** exact `Fraction` year-fractions (cost: slow cold build) give bit-exact float/Decimal parity; bucketed padded matrices beat per-bond loops and avoid ragged-array overhead; floating-point Newton with bisection fallback trades a little code for guaranteed convergence.
 
 ## 3. User Interface
-CLI (`python -m bondengine.cli`) printing a table plus JSON with cash flows; Python library API.
+CLI (`python -m bondengine.cli`) printing a table plus JSON with cash flows; Python library API.  
+CLI (`python -m bondengine.cli`) with table and JSON output; Python library API; optional Streamlit dashboard (`dashboard/app.py`) for pricing, cash flows, price–yield and scenario analysis, and batch JSON pricing.
 
 ## 4. System Architecture & Technical Approach
 Street convention: `P_dirty = Σ CF_i (1+y/f)^-(i+w)`, `w = 1 − yf(start,settle)/yf(period)`; coupon_i = face·rate·yf(period_i); clean = dirty − accrued. Supported: 30/360 US, 30E/360, ACT/360, ACT/365F, ACT/ACT ISDA and ICMA (reference periods handle stubs). Schedules roll backward from maturity (no day drift), modified-following/following/preceding adjustment.
